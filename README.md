@@ -5,8 +5,6 @@
 Control Pixel Buds Pro 2 from the macOS menu bar: battery, noise control, equalizer. [Deutsche Fassung](README.de.md)
 
 > **Early version, unofficial.** Not made, endorsed or supported by Google. "Pixel Buds" is a trademark of Google LLC and is used here only to say what the app works with. Tested with one pair of Pixel Buds Pro 2 on a MacBook Pro (M2) with macOS 26.6. The interface is in German.
->
-> **Not tried yet:** taking an earbud out or putting it into the case while the panel is open, and closing the lid of the Mac while the earbuds are connected. Both are built in, but nobody has checked them on real earbuds.
 
 ![The panel in its different states, drawn with sample values](Design/uebersicht-dunkel.png)
 

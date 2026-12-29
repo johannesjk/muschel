@@ -3,8 +3,6 @@
 Pixel Buds Pro 2 aus der macOS-Menüleiste steuern: Akku, Geräuschmodus, Equalizer. [English version](README.md)
 
 > **Frühe Version, inoffiziell.** Nicht von Google gemacht, geprüft oder unterstützt. „Pixel Buds“ ist eine Marke von Google LLC und steht hier nur, damit klar ist, wofür die App gedacht ist. Getestet mit einem Paar Pixel Buds Pro 2 an einem MacBook Pro (M2) mit macOS 26.6.
->
-> **Noch nicht ausprobiert:** einen Ohrhörer herausnehmen oder ins Case legen, während das Fenster offen ist, und den Mac zuklappen, während die Ohrhörer verbunden sind. Beides ist eingebaut, aber noch nicht mit echten Ohrhörern geprüft.
 
 ![Das Fenster in seinen Zuständen, mit Beispielwerten gezeichnet](Design/uebersicht-dunkel.png)
 
