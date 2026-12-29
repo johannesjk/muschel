@@ -1,0 +1,9 @@
+.build/
+build/
+.DS_Store
+# Signing keys and certificates never belong here
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
